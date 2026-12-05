@@ -6,6 +6,12 @@
   English | <a href="README.zh-CN.md">简体中文</a>
 </p>
 
+> [!WARNING]
+> **This repository is archived.** The built-in Hermes Desktop UI has caught up, so this
+> theme no longer earns its place and is not maintained: no bug fixes, no compatibility
+> updates for future Hermes releases. The code stays here for reference and the plugin
+> still installs, but use Hermes' own appearance settings for anything long term.
+
 <h1 align="center">Codex Theme</h1>
 
 <p align="center">
@@ -92,6 +98,9 @@ label and hint the plugin shows.
 | Accent | `#339CFF` | `#0285FF` |
 
 ## Install
+
+Archived repository: the catalog listing may be retired too, so the install commands
+below are not guaranteed long term.
 
 Listed in the official [plugin catalog](https://hermes-agent.nousresearch.com/docs/plugins):
 

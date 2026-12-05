@@ -6,6 +6,11 @@
   <a href="README.md">English</a> | 简体中文
 </p>
 
+> [!WARNING]
+> **本仓库已归档。** 新版 Hermes 桌面的自带界面已经够用，这个主题没有必要再留，
+> 即日起不再维护：不再修问题，也不再跟进新版 Hermes 的兼容。代码留作参考，
+> 插件仍可安装，长期使用请直接用 Hermes 自带的外观设置。
+
 <h1 align="center">Codex Theme</h1>
 
 <p align="center">
@@ -86,6 +91,8 @@
 | 强调色 | `#339CFF` | `#0285FF` |
 
 ## 安装
+
+仓库已归档，官方插件市场的收录也可能随后撤下，下面两条安装命令不保证长期可用。
 
 已收录进官方[插件市场](https://hermes-agent.nousresearch.com/docs/plugins)：
 
